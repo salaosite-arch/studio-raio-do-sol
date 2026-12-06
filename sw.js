@@ -1,10 +1,12 @@
-const CACHE_NAME = 'raiodosol-cache-v16';
+const CACHE_NAME = 'raiodosol-cache-v17';
 const ASSETS_TO_CACHE = [
   '/',
   '/index.html',
   '/dashboard.html',
   '/dashboard.css',
   '/dashboard.js',
+  '/christmas-theme.css',
+  '/christmas-theme.js',
   '/styles.css',
   '/app.js',
   '/api-config.js',

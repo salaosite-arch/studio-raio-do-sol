@@ -3,7 +3,7 @@
   "cleanUrls": true,
   "headers": [
     {
-      "source": "/(sw\\.js|index\\.html|dashboard\\.html|dashboard\\.js|dashboard\\.css|app\\.js|styles\\.css|api-config\\.js|manifest\\.json)",
+      "source": "/(sw\\.js|index\\.html|dashboard\\.html|dashboard\\.js|dashboard\\.css|christmas-theme\\.css|christmas-theme\\.js|app\\.js|styles\\.css|api-config\\.js|manifest\\.json)",
       "headers": [
         {
           "key": "Cache-Control",

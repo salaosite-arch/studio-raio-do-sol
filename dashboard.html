@@ -17,7 +17,7 @@
     
     <script>
         (function() {
-            const APP_VERSION = 'v60';
+            const APP_VERSION = 'v61';
             let reloading = false;
             const triggerSafeReload = (ver) => {
                 if (reloading) return;
@@ -35,7 +35,7 @@
                 });
 
                 window.addEventListener('load', () => {
-                    navigator.serviceWorker.register('sw.js?v=16', { updateViaCache: 'none' })
+                    navigator.serviceWorker.register('sw.js?v=17', { updateViaCache: 'none' })
                         .then(reg => {
                             if (reg.update) reg.update();
                             if (reg.waiting) reg.waiting.postMessage({ type: 'SKIP_WAITING' });
@@ -101,6 +101,9 @@
 
     <!-- Dashboard Styles -->
     <link rel="stylesheet" href="dashboard.css?v=58">
+    <!-- Edição Especial de Natal 2026 (auto-desliga em 01/01/2027) -->
+    <link rel="stylesheet" href="christmas-theme.css?v=1">
+    <script src="christmas-theme.js?v=1" defer></script>
     
     <!-- Local file protocol blocker & guide overlay -->
     <script>
