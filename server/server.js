@@ -93,7 +93,7 @@ app.get('/api/health', (req, res) => {
 });
 
 app.get('/api/version', (req, res) => {
-    res.json({ version: 'v61', swVersion: 'raiodosol-cache-v17', timestamp: Date.now() });
+    res.json({ version: 'v62', swVersion: 'raiodosol-cache-v18', timestamp: Date.now() });
 });
 
 // ==========================================

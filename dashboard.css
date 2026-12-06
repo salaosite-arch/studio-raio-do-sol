@@ -10854,15 +10854,15 @@ body.excel-col-dragging * {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  min-width: 225px;
-  height: 40px;
-  padding: 0 15px;
+  min-width: 235px;
+  height: 46px;
+  padding: 0 16px;
   border-radius: 999px;
   border: 1.5px solid #DFD3BC;
   background: #FFFDF9;
   color: #1F1A14;
   font-family: 'Inter', sans-serif;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
   cursor: pointer;
   transition: all 0.2s ease;
@@ -10883,14 +10883,72 @@ body.excel-col-dragging * {
   .v4-custom-filter-btn {
     width: 100% !important;
     min-width: 0 !important;
+    min-height: 50px !important;
+    height: auto !important;
+    padding: 12px 18px !important;
+    font-size: 16.5px !important;
     box-sizing: border-box !important;
   }
   .v4-custom-filter-menu {
     width: 100% !important;
     max-width: 100% !important;
+    max-height: 62vh !important;
     left: 0 !important;
     right: 0 !important;
+    padding: 10px !important;
     box-sizing: border-box !important;
+  }
+  .v4-filter-option {
+    font-size: 17px !important;
+    padding: 13px 14px !important;
+    min-height: 52px !important;
+    gap: 12px !important;
+  }
+  .v4-filter-opt-left img,
+  .v4-filter-opt-left svg {
+    width: 34px !important;
+    height: 34px !important;
+    flex-shrink: 0 !important;
+  }
+  .v4-filter-badge,
+  .v4-filter-price {
+    font-size: 14px !important;
+    padding: 5px 11px !important;
+  }
+  .v4-filter-search-input {
+    font-size: 16.5px !important;
+    padding: 12px 14px !important;
+  }
+  /* Modal de Novo Agendamento: selects e listas maiores para leitura confortável no celular */
+  #apptProfessional,
+  #apptProfessional2,
+  .appt-form .appt-select,
+  .appt-form .form-input,
+  #apptServiceBtn {
+    font-size: 17px !important;
+    min-height: 52px !important;
+    padding-top: 12px !important;
+    padding-bottom: 12px !important;
+  }
+  #apptProfessional option,
+  #apptProfessional2 option {
+    font-size: 17px !important;
+    padding: 12px 10px !important;
+  }
+  #apptServiceDropdown {
+    max-height: 52vh !important;
+  }
+  #apptServiceDropdown .niche-header {
+    font-size: 16px !important;
+    padding: 13px 16px !important;
+  }
+  #apptServiceDropdown .custom-option-item {
+    font-size: 17px !important;
+    padding: 13px 16px !important;
+    min-height: 50px !important;
+  }
+  #apptServiceDropdown .custom-option-price {
+    font-size: 14.5px !important;
   }
   .btn-confirmar-dia-wa,
   .btn-toggle-drawer {
@@ -11022,14 +11080,14 @@ body.dark-mode .v4-custom-filter-btn {
   position: absolute;
   top: calc(100% + 8px);
   left: 0;
-  width: 295px;
-  max-height: 360px;
+  width: 330px;
+  max-height: 440px;
   overflow-y: auto;
   background: #FFFFFF;
   border: 1.5px solid #E5D9C3;
   border-radius: 16px;
   box-shadow: 0 18px 42px rgba(31, 26, 20, 0.16);
-  padding: 8px;
+  padding: 10px;
   z-index: 600;
   display: none;
 }
@@ -11042,9 +11100,9 @@ body.dark-mode .v4-custom-filter-menu {
   border-color: rgba(201, 168, 76, 0.3);
 }
 .v4-filter-search-wrap {
-  padding: 4px 4px 8px;
+  padding: 4px 4px 10px;
   border-bottom: 1px solid #F0E8D8;
-  margin-bottom: 6px;
+  margin-bottom: 8px;
   position: sticky;
   top: 0;
   background: inherit;
@@ -11052,11 +11110,11 @@ body.dark-mode .v4-custom-filter-menu {
 }
 .v4-filter-search-input {
   width: 100%;
-  padding: 8px 11px;
-  border-radius: 10px;
-  border: 1px solid #DFD3BC;
+  padding: 11px 13px;
+  border-radius: 11px;
+  border: 1.5px solid #DFD3BC;
   background: #FAF6EE;
-  font-size: 12.5px;
+  font-size: 15.5px;
   font-family: 'Inter', sans-serif;
   color: #1F1A14;
   outline: none;
@@ -11069,11 +11127,12 @@ body.dark-mode .v4-custom-filter-menu {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
-  padding: 8px 10px;
-  border-radius: 10px;
+  gap: 11px;
+  padding: 11px 12px;
+  min-height: 48px;
+  border-radius: 11px;
   cursor: pointer;
-  font-size: 13px;
+  font-size: 15.5px;
   font-weight: 600;
   color: #1F1A14;
   transition: background 0.15s ease;
@@ -11095,9 +11154,15 @@ body.dark-mode .v4-filter-option:hover {
 .v4-filter-opt-left {
   display: flex;
   align-items: center;
-  gap: 9px;
+  gap: 11px;
   min-width: 0;
   overflow: hidden;
+}
+.v4-filter-opt-left img,
+.v4-filter-opt-left svg {
+  width: 32px !important;
+  height: 32px !important;
+  flex-shrink: 0 !important;
 }
 .v4-filter-opt-name {
   white-space: nowrap;
@@ -11105,22 +11170,46 @@ body.dark-mode .v4-filter-option:hover {
   text-overflow: ellipsis;
 }
 .v4-filter-badge {
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 700;
-  padding: 2px 7px;
+  padding: 4px 10px;
   border-radius: 999px;
   background: #F3EFE6;
   color: #6E6252;
   flex-shrink: 0;
 }
 .v4-filter-price {
-  font-size: 11.5px;
+  font-size: 13.5px;
   font-weight: 800;
   color: #9A731F;
   background: #FEF9EE;
-  padding: 2px 7px;
-  border-radius: 6px;
+  padding: 4px 10px;
+  border-radius: 8px;
   flex-shrink: 0;
+}
+
+/* Melhoria de acessibilidade visual nos selects do Modal de Agendamento (desktop e mobile) */
+#apptProfessional,
+#apptProfessional2 {
+  font-size: 16px !important;
+  min-height: 48px !important;
+}
+#apptProfessional option,
+#apptProfessional2 option {
+  font-size: 16px;
+  padding: 10px;
+}
+#apptServiceDropdown .niche-header {
+  font-size: 15px !important;
+  padding: 11px 14px !important;
+}
+#apptServiceDropdown .custom-option-item {
+  font-size: 15.5px !important;
+  padding: 11px 14px !important;
+  min-height: 46px !important;
+}
+#apptServiceDropdown .custom-option-price {
+  font-size: 13.5px !important;
 }
 
 /* 5. POPOVER DE DETALHES 2.0 (PRINT 1 — BOTÃO GIGANTE SÊNIOR DE WHATSAPP) */
